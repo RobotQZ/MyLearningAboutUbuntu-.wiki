@@ -22,3 +22,16 @@
   sudo gedit /etc/bash.bashrc也是在最后一行添加
   PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/lib/pkgconfig
   export PKG_CONFIG_PATH
+
+4、 无法获得锁 /var/lib/dpkg/lock - open (11: 资源暂时不可用)
+    无法锁定管理目录(/var/lib/dpkg/)，是否有其他进程正占用它？
+ 
+  解决办法如下
+
+  1。终端输入 ps  aux ，列出进程。找到含有apt-get的进程，直接sudo kill PID。
+
+  2。强制解锁,命令
+
+  sudo rm /var/cache/apt/archives/lock
+
+ sudo rm /var/lib/dpkg/lock
