@@ -9,6 +9,8 @@
 
 比如： g++ example.cpp `pkg-config opencv --libs --cflags opencv` -o example
 
+（有一个“`”上标符号）
+
 ----------------------------------------------------------------------------------------------------
 
 3、将文件/etc/ld.so.conf中添加一行代码/usr/local/lib
