@@ -5,3 +5,5 @@ This is most likely caused by the lack of administrative privileges associated w
 exportfs: command not found
 A：直接使用超级用户权限
 $:sudo ...
+2\mpiuser@ubuntu-cloud:~/cloud$ mpirun -np 5 -hosts client1,localhost ./cpi
+bash: /usr/local/bin/hydra_pmi_proxy: No such file or directory
