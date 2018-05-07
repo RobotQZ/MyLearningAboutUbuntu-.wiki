@@ -19,5 +19,7 @@ dpkg：错误：正在解析文件 '/var/lib/dpkg/updates/0012' 第 0 行附近:
 解决如下：
 
 sudo rm /var/lib/dpkg/updates/*
+
 sudo apt-get update
+
 sudo apt-get upgrade
