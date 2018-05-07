@@ -11,3 +11,13 @@ sudo rm /var/cache/apt/archives/lock
  
 sudo rm /var/lib/dpkg/lock
  
+
+sudo dpkg --configure -a
+dpkg：错误：正在解析文件 '/var/lib/dpkg/updates/0012' 第 0 行附近:
+ 在字段名 #padding 中发现换行符
+
+解决如下：
+
+sudo rm /var/lib/dpkg/updates/*
+sudo apt-get update
+sudo apt-get upgrade
